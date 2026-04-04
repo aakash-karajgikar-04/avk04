@@ -12,12 +12,6 @@ month = 1 # int(input("Choose a month: "))
 dateNum = 1 # int(input("Choose a day within the month: "))
 weeksInYr = 52
 
-# monthName = datetime.date(year, month, dateNum).strftime("%b")
-
-# dateFormatNums = f"{month:02}/{dateNum:02}/{year:04}"
-
-# dateFormatMthName = f"{monthName} {dateNum}, {year}"
-
 days_of_week = [
     "Sunday",
     "Monday",

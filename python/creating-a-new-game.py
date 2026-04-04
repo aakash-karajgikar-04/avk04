@@ -4,7 +4,6 @@ import sys
 import math
 import random
 
-
 pygame.init()
 screen = pygame.display.set_mode((140, 700))
 

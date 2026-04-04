@@ -35,6 +35,3 @@ elif (dateFormatPreference == 1):
     prefDateF = f"{monthName} {dateNum:02}, {year:04}"
     formattingDate()
     
-
-
-

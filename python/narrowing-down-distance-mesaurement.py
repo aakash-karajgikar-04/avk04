@@ -3,11 +3,6 @@
 
 MM_IN_CM = CM_IN_DM = DIM_IN_M = M_IN_DAM = DAM_IN_HM = HM_IN_KM = 10
 
-'''
-The acronym DIM represents "Decimeter", while the acronym DAM represents 
-"Decameter". 
-'''
-
 def is_float(userInput):
     try:
         float(userInput)

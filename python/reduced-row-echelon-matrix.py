@@ -1,5 +1,6 @@
 # FINDING THE REDUCED ROW ECHELON FORM OF A MATRIX:
 
+
 import numpy as np
 
 num_rows = int(input("Choose the number of rows for the matrix: "))
