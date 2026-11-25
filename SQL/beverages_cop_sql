@@ -1,0 +1,17 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE IF NOT EXISTS beverages ()
+
+CREATE TABLE IF NOT EXISTS beverages (
+id INTEGER PRIMARY KEY,
+name TEXT NOT NULL,
+safe_to_consume BOOLEAN NOT NULL,
+price NUMERIC NOT NULL CHECK (price >= 0),
+energy_boost_score INTEGER CHECK (energy_boost_score BETWEEN 1 AND 10)
+category TEXT NOT NULL
+);
+INSERT INTO beverages (name, safe_to_consume, price, energy_boost_score, category) VALUES
+('Espresso', 1, 3.50, 9, 'Coffee'),
+('Green Tea', 1, 2.50, 4, 'Tea'),
+('Super Tonic X', 0, 5.50, 8, 'Experimental'),
+('Energy Blast Max', 1, 4.00, 10, 'Energy Drink'),
+('Chamomile Tea', 1, 3.00, 1, 'Tea');
